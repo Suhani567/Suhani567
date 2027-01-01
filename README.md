@@ -1,4 +1,4 @@
-# Hi ![], I'm Suhani
+# Hi!, I'm Suhani :)
 <!-- <div align="center">
   <img height="150" src="https://media.tenor.com/n6aE1z2sIRwAAAAi/%E0%B8%A1%E0%B8%87%E0%B8%A5%E0%B8%87-sassy.gif" />
 </div> -->
